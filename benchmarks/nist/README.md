@@ -2,6 +2,8 @@
 
 The prior 400 ppm replay suggested keeping the bypass (blank) signal fast while thinning the sorbent signal. I tested the **same one-minute rule** on all three CO₂ panels in [NIST Figure 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC10941306/#F3). Keeping the bypass reduced the worst error on every panel, but thinning the sorbent to once a minute still gave up to **60.8% error** in the fastest run. That is too large to recommend one minute as a general default.
 
+**Follow-up:** the [clock-error versus cadence replay](CLOCK-AREA.md) compares timestamp displacement and sparse logging on these same plotted curves.
+
 ## Results
 
 Maximum absolute relative error versus the **dense plotted** integral over the same integration window:
