@@ -1,0 +1,6 @@
+{
+  "offset":[0,0],
+  "existing":["21/20"],
+  "candidates":[{"time":2,"cost":1}],
+  "windows":[{"label":"reaction","start":1,"stop":3,"need":1}]
+}

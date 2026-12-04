@@ -2,6 +2,8 @@
 
 A synchronization marker is a single event recorded by both the experiment controller and the CO₂ logger. This extension audits a fixed sampling schedule, finds a least-cost schedule conditional on those measurements, and computes **how much extra marker error would make a fixed schedule fail**. It reports inconsistent calibration separately: no clock that fits the markers is not a pass.
 
+**If clock speed can vary during the run:** use the [bounded changing-rate checker](CHANGING-RATE.md); matching the markers alone does not rule out a missed reading between them.
+
 ## What the fixture shows
 
 Revisit the synthetic two-window example from the [affine clock audit](AFFINE.md). Bias is initially allowed in [−2,2] and fractional drift in [−0.01,0.01]. The original cost-10 shift plan fails; a plan robust to that whole uncalibrated box costs 18.

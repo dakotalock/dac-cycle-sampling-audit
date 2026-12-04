@@ -1,0 +1,54 @@
+{
+  "status": "optimal",
+  "cost": 1,
+  "selected_times": [
+    "2"
+  ],
+  "selected_binary": [
+    1
+  ],
+  "dual_arc_flows": [
+    0,
+    0,
+    1
+  ],
+  "audit": {
+    "status": "covered",
+    "windows": [
+      {
+        "window": "reaction",
+        "minimum_count": 1,
+        "required": 1,
+        "mapped_window": [
+          "43/40",
+          "3"
+        ],
+        "observed_times": [
+          "2"
+        ],
+        "clock_offset_knots": [
+          [
+            "0",
+            "0"
+          ],
+          [
+            "1",
+            "3/40"
+          ],
+          [
+            "2",
+            "0"
+          ],
+          [
+            "3",
+            "0"
+          ],
+          [
+            "4",
+            "0"
+          ]
+        ]
+      }
+    ]
+  }
+}
