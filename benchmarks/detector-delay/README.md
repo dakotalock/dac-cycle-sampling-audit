@@ -2,6 +2,8 @@
 
 Two finite-window capture assays can rank in either order even when they used the **same** detector and agree with the same early calibration. A later read of the *same calibration pulse* can resolve the ranking. In the constructed example, analyzing the two assays separately **still cannot tell which wins**. This is an exact model result; the numbers below are synthetic and not NIST measurements.
 
+**Follow-up:** the [unknown signal timing budget](SHAPE-BUDGET.md) quantifies how much the ranking depends on the assumed input shapes.
+
 ## A worked decision
 
 Assays A and B each have a known, uniform normalized input on [0, 2]. A stops logging at 8, B at 7. Their measured areas are 9 and 8, respectively, in the same arbitrary mass units. The detector has unit gain and an unknown shared delay distribution on [0, 8]. Calibrate it with a known unit pulse uniform on [0, 1]; you do not need two separate pulses to get two cumulative reads.
