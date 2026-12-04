@@ -60,3 +60,5 @@ The output includes the uptake-only estimate, humidity-only prediction, correcte
 ## Credit and reuse
 
 Zihui Zhou and coauthors designed the experiment and collected the data. Dakota Rain Lock's CarbonSwarm project posed the sparse-measurement question. Codex developed this retrospective reanalysis, code and tests. The statistical difference estimator comes from survey sampling. The contribution here is the measured comparison, the schedule-dependent reversal and a tool a lab can apply prospectively. The MIT license covers this project's original software and documentation. The original experimental workbook is retrieved from the publisher under its own terms. [CarbonSwarm](https://carbonswarm.dakota-lock.chatgpt.site/) · [Carbon Decision Lab](https://carbondecisionlab.netlify.app/) · [License](LICENSE)
+
+See [Research credits and provenance](RESEARCH-CREDITS.md) for the original GPT-5.6 Sol manuscript work and the later CarbonSwarm analyses.
