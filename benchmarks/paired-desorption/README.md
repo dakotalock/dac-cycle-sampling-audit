@@ -13,6 +13,8 @@ The original experiment is [Song et al., JACS Au (2022)](https://doi.org/10.1021
 
 T50 is the first time when half of the **chosen-window** change has appeared: cumulative baseline-adjusted concentration area for the outlet and first crossing of half the net mass lost for the balance. Each channel is normalized by its own final value. At 150 minutes for cold TEPA50, the balance had registered about **32%** of its chosen-window change and the outlet about **14%**. Across the sensitivity grid, the gap remains about 14–25 percentage points. For that sample the nominal outlet-minus-balance gap is about **52, 20, and 5 minutes** at the 25%, 50%, and 75% crossings. These plots are not well described by a single timestamp shift between the two channels.
 
+**Follow-up:** the [minimum blank audit](BLANK-BUDGET.md) turns the cold mass gain into a threshold a matched blank could falsify.
+
 ## What changes in the next experiment
 
 Both cold balance curves temporarily **gain** roughly 0.6–0.7 percentage points relative to their starting mass on the selected window. Cumulative release of CO₂ alone, with fixed tare and no other mass changes, cannot do that. Thus using the cold balance curve as the known, nonnegative input shape for the [shared-delay model](../detector-delay/README.md) would silently violate an assumption. This does **not** identify the source of that mass increase or disprove the original paper's capture conclusions. Candidate confounders include balance drift or buoyancy during heating and release of other species.
