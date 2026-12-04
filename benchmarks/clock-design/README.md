@@ -12,6 +12,8 @@ python3 -m unittest -v
 
 Python standard library. All times are on a shared nominal scale; use exact decimals or fraction strings. `offset` is a hard closed interval: add the same offset to each requested window's start and stop to express it on the reading clock. Windows include the start and exclude the stop. `existing` are available timestamps and `candidates` give available timestamps with nonnegative integer costs. Require at least `need` samples in each window for every permitted offset. Cost units are arbitrary; scale rational costs to integers. Timestamps must be unique. A reading can serve different windows in different allowed worlds, or overlapping windows in the same world if that is appropriate for the protocol.
 
+**If the clocks can drift:** use the [affine clock audit and planner](AFFINE.md), which checks a bias and rate band together.
+
 ## A counterexample to checking only the extremes
 
 The example has before and after windows, each needing two observations. At offset −2 and +2 seconds both windows appear covered. At offset +1, **neither contains a reading**. The cheapest robust plan adds six observations at times 0, 1, 1.5, 6, 7, and 7.5, costing **10** in total. It guarantees at least two readings in each window across the entire closed offset band, not just integer offsets. The JSON contains a separate certificate that proves no cheaper plan works. This example is synthetic.

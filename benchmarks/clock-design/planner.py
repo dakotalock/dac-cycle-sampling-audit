@@ -135,6 +135,10 @@ def verify_certificate(case,chosen,flow):
     groups,bad=group(case)
     if bad is not None:
         raise ValueError("Cannot verify a schedule for an infeasible input")
+    return verify_arcs(case,groups,chosen,flow)
+
+def verify_arcs(case,groups,chosen,flow):
+    """Validate optimality for a supplied set of interval constraints."""
     n,need,arcs=problem(case,groups)
     if (len(chosen)!=n or any(type(i) is not int or i not in (0,1) for i in chosen)
         or len(flow)!=len(arcs) or any(type(x) is not int or x<0 for x in flow)):
