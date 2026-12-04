@@ -12,6 +12,8 @@ These are reproducible secondary analyses, not independent lab tests. Start with
 
 The NIST analysis numerically tests all sampling phases of the displayed piecewise-linear traces, not just one clock alignment. Cambridge uses a common window selected by a recorded rule. The methods, source hashes, code and outputs are supplied in the study folders. Third-party source PDFs and data archives are not redistributed here; the repository license concerns our original materials.
 
+**Measurement design tool (synthetic example).** The [clock-robust planner](clock-design/README.md) finds the cheapest available readings that cover chosen windows at every allowed shared clock offset, with a checkable optimum certificate.
+
 **Next validation.** Record both fast transitions at full rate on repeat flow-through runs; predefine a logging rule and tolerance, then test against untouched runs. To validate a sealed-chamber uptake claim separately, collect aligned inside/outside CO₂, independent tracer or air-exchange readings, a matched blank, and an independent same-run uptake check. Preserve failures and inconclusive results along with passes.
 
 Research direction: Dakota Rain Lock and [CarbonSwarm](https://carbonswarm.dakota-lock.chatgpt.site/). Credit for each original experiment is given in its benchmark. The Cambridge and NIST reanalyses were prepared by Fern.
