@@ -1,0 +1,186 @@
+{
+  "S5b_PEI50": {
+    "nominal": {
+      "mass_loss_percentage_points": 6.0073,
+      "gas_area_ppm_min": 7204.8353,
+      "gas_fractions_60_120_150": [
+        0.1256,
+        0.5451,
+        0.9285
+      ],
+      "mass_fractions_60_120_150": [
+        0.1199,
+        0.5802,
+        0.936
+      ],
+      "gas_T25_T50_T75": [
+        90.8728,
+        116.4605,
+        134.7917
+      ],
+      "mass_T25_T50_T75": [
+        89.0899,
+        113.746,
+        133.2778
+      ],
+      "gas_minus_mass_quantile_min": [
+        1.7828,
+        2.7145,
+        1.5139
+      ],
+      "max_mass_gain_above_start_pp": 0.0
+    },
+    "sensitivity": {
+      "T50_gap_min": [
+        2.1676,
+        3.3687
+      ],
+      "mass_minus_gas_150_fraction": [
+        0.0022,
+        0.0224
+      ],
+      "mass_gain_pp": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "S5b_TEPA50": {
+    "nominal": {
+      "mass_loss_percentage_points": 8.3865,
+      "gas_area_ppm_min": 10359.7731,
+      "gas_fractions_60_120_150": [
+        0.1187,
+        0.5328,
+        0.8931
+      ],
+      "mass_fractions_60_120_150": [
+        0.1074,
+        0.5336,
+        0.8947
+      ],
+      "gas_T25_T50_T75": [
+        91.6107,
+        117.2176,
+        137.3309
+      ],
+      "mass_T25_T50_T75": [
+        92.5873,
+        117.3175,
+        137.271
+      ],
+      "gas_minus_mass_quantile_min": [
+        -0.9766,
+        -0.0999,
+        0.06
+      ],
+      "max_mass_gain_above_start_pp": 0.0
+    },
+    "sensitivity": {
+      "T50_gap_min": [
+        -0.7077,
+        0.3327
+      ],
+      "mass_minus_gas_150_fraction": [
+        -0.007,
+        0.0084
+      ],
+      "mass_gain_pp": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "S7b_PEI50": {
+    "nominal": {
+      "mass_loss_percentage_points": 7.8322,
+      "gas_area_ppm_min": 6136.7693,
+      "gas_fractions_60_120_150": [
+        0.0509,
+        0.2136,
+        0.322
+      ],
+      "mass_fractions_60_120_150": [
+        0.0249,
+        0.1482,
+        0.3998
+      ],
+      "gas_T25_T50_T75": [
+        129.1711,
+        195.9331,
+        222.5084
+      ],
+      "mass_T25_T50_T75": [
+        132.5799,
+        165.3881,
+        217.0457
+      ],
+      "gas_minus_mass_quantile_min": [
+        -3.4088,
+        30.545,
+        5.4627
+      ],
+      "max_mass_gain_above_start_pp": 0.6123
+    },
+    "sensitivity": {
+      "T50_gap_min": [
+        27.6669,
+        34.5744
+      ],
+      "mass_minus_gas_150_fraction": [
+        0.0581,
+        0.1046
+      ],
+      "mass_gain_pp": [
+        0.5984,
+        0.6466
+      ]
+    }
+  },
+  "S7b_TEPA50": {
+    "nominal": {
+      "mass_loss_percentage_points": 7.4996,
+      "gas_area_ppm_min": 5069.6188,
+      "gas_fractions_60_120_150": [
+        0.039,
+        0.115,
+        0.1354
+      ],
+      "mass_fractions_60_120_150": [
+        0.0117,
+        0.0959,
+        0.3215
+      ],
+      "gas_T25_T50_T75": [
+        192.5346,
+        218.0521,
+        234.0275
+      ],
+      "mass_T25_T50_T75": [
+        140.6126,
+        198.5274,
+        229.0662
+      ],
+      "gas_minus_mass_quantile_min": [
+        51.9219,
+        19.5247,
+        4.9613
+      ],
+      "max_mass_gain_above_start_pp": 0.6694
+    },
+    "sensitivity": {
+      "T50_gap_min": [
+        16.8321,
+        23.8049
+      ],
+      "mass_minus_gas_150_fraction": [
+        0.1395,
+        0.245
+      ],
+      "mass_gain_pp": [
+        0.6407,
+        0.7097
+      ]
+    }
+  }
+}
