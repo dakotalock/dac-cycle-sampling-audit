@@ -1,0 +1,117 @@
+{
+  "electrical_rows": 208465,
+  "electrical_first": "2023-12-03 19:17:21.783000",
+  "electrical_last": "2023-12-15 19:38:04.323900",
+  "co2_valid_rows": 48972,
+  "co2_rows_in_electrical_log": 0,
+  "co2_rows_within_event_span": 0,
+  "sensor_last_before_electrical": "2023-11-29 14:18:53",
+  "sensor_first_after_electrical": "2024-01-20 03:18:38",
+  "bracketing_separation_days": 51.541493055555556,
+  "detected_events": 865,
+  "incomplete_electrical": 1,
+  "complete_electrical": 864,
+  "complete_near_five_minutes": 864,
+  "first_complete_on": "2023-12-03 19:32:21.783000",
+  "last_complete_off": "2023-12-15 19:18:04.325500",
+  "sensor_gaps_over_90_s": null,
+  "other_aranet_exports": [
+    {
+      "member": "Open Access Data - CEJ/CO2 Sensor Data/Aranet4_11EF7_2024-08-15T17_08_020100.csv",
+      "first": "2024-07-27 22:39:48",
+      "last": "2024-08-15 17:07:03",
+      "co2_rows_in_electrical_log": 0
+    },
+    {
+      "member": "Open Access Data - CEJ/CO2 Sensor Data/Aranet4_11EF7_2024-08-19T11_39_050100.csv",
+      "first": "2024-07-27 22:39:48",
+      "last": "2024-08-19 11:38:07",
+      "co2_rows_in_electrical_log": 0
+    },
+    {
+      "member": "Open Access Data - CEJ/CO2 Sensor Data/Aranet4_11EF7_2024-08-20T11_25_320100(1).csv",
+      "first": "2024-07-27 22:39:48",
+      "last": "2024-08-20 11:24:52",
+      "co2_rows_in_electrical_log": 0
+    },
+    {
+      "member": "Open Access Data - CEJ/CO2 Sensor Data/Aranet4_11EF7_2024-08-24T15_00_300100.csv",
+      "first": "2024-07-27 22:39:48",
+      "last": "2024-08-24 14:59:51",
+      "co2_rows_in_electrical_log": 0
+    },
+    {
+      "member": "Open Access Data - CEJ/CO2 Sensor Data/Aranet4_11EF7_2024-08-30T14_39_530100(1).csv",
+      "first": "2024-07-27 22:39:48",
+      "last": "2024-08-30 14:39:22",
+      "co2_rows_in_electrical_log": 0
+    },
+    {
+      "member": "Open Access Data - CEJ/CO2 Sensor Data/Aranet4_11EF7_2024-09-06T15_52_510100.csv",
+      "first": "2024-07-27 22:39:48",
+      "last": "2024-09-06 15:52:07",
+      "co2_rows_in_electrical_log": 0
+    },
+    {
+      "member": "Open Access Data - CEJ/CO2 Sensor Data/Aranet4_11EF7_2024-09-16T16_18_390100.csv",
+      "first": "2024-07-27 22:39:48",
+      "last": "2024-09-16 16:17:38",
+      "co2_rows_in_electrical_log": 0
+    }
+  ],
+  "longest_gaps": [],
+  "all_offsets_scoreable": 0,
+  "unscoreable_no_shift": 864,
+  "offsets": [
+    {
+      "offset_s": -120,
+      "scoreable": 0,
+      "core_median_ppm": null,
+      "early_core_count": 0,
+      "late_core_count": 0,
+      "early_median_ppm": null,
+      "late_median_ppm": null,
+      "late_early_ratio": null
+    },
+    {
+      "offset_s": -60,
+      "scoreable": 0,
+      "core_median_ppm": null,
+      "early_core_count": 0,
+      "late_core_count": 0,
+      "early_median_ppm": null,
+      "late_median_ppm": null,
+      "late_early_ratio": null
+    },
+    {
+      "offset_s": 0,
+      "scoreable": 0,
+      "core_median_ppm": null,
+      "early_core_count": 0,
+      "late_core_count": 0,
+      "early_median_ppm": null,
+      "late_median_ppm": null,
+      "late_early_ratio": null
+    },
+    {
+      "offset_s": 60,
+      "scoreable": 0,
+      "core_median_ppm": null,
+      "early_core_count": 0,
+      "late_core_count": 0,
+      "early_median_ppm": null,
+      "late_median_ppm": null,
+      "late_early_ratio": null
+    },
+    {
+      "offset_s": 120,
+      "scoreable": 0,
+      "core_median_ppm": null,
+      "early_core_count": 0,
+      "late_core_count": 0,
+      "early_median_ppm": null,
+      "late_median_ppm": null,
+      "late_early_ratio": null
+    }
+  ]
+}
