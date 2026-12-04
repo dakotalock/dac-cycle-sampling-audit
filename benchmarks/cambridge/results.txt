@@ -1,0 +1,8 @@
+Trace SHA-256: 93186784c196ee62d85486fa8a1209da77cd0e5b980900da8a24e084274fc201
+Windows: minutes 0–4 and 20–24
+uncharged, KOH-soaked: n=80, t=0–79, start=441.4, end=428.6, decline=12.8 ppm
+negatively charged: n=25, t=0–24, start=393.2, end=382.2, decline=11.0 ppm
+blank cloth: n=52, t=0–51, start=457.0, end=460.0, decline=-3.0 ppm
+positively charged: n=47, t=0–46, start=432.0, end=47.6, decline=384.4 ppm
+Positive minus strongest control decline: 371.6 ppm
+Equal independent bounded error per window to erase contrast: 92.90 ppm

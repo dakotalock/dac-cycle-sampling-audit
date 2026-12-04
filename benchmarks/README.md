@@ -1,0 +1,15 @@
+# Public-data benchmarks for CarbonSwarm
+
+These are reproducible secondary analyses, not independent lab tests. Start with the archived source at each DOI. The within-cycle logging audit, sealed-box comparison, and repository's original across-cycle audit answer different questions.
+
+| Benchmark | Finding | What the evidence does not establish |
+|---|---|---|
+| [NIST paired breakthrough curves](nist/README.md) · [source DOI](https://doi.org/10.1021/acs.iecr.2c04050) | Reconstruct 0.228 mol CO₂/kg from the plotted 400 ppm run. The one-minute logging rule failed on faster runs, missing the dense plotted integral by up to 60.8% even with the full bypass. Keeping the bypass and sampling the sorbent at ten seconds stayed under 1% on these four curves. | Raw repeat-run performance, transfer across instruments or sorbents, and net or durable removal. |
+| [Cambridge sealed-box sorbent and controls](cambridge/README.md) · [data DOI](https://doi.org/10.17863/CAM.105385) | Raw chamber traces show a 384.4 ppm drop for the charged sorbent versus 12.8 ppm for the strongest control under the fixed comparison. | Uptake attributed independently from air exchange. The traces do not validate the tracer-retention solver. |
+| [Berkeley field-cycle audit](../README.md) · [source DOI](https://doi.org/10.1038/s41586-024-08080-x) | On the same outdoor campaign, humidity assistance helped randomized ten-assay schedules but hurt one regular schedule. | General superiority of any schedule or estimates of net removal. |
+
+The NIST analysis numerically tests all sampling phases of the displayed piecewise-linear traces, not just one clock alignment. Cambridge uses a common window selected by a recorded rule. The methods, source hashes, code and outputs are supplied in the study folders. Third-party source PDFs and data archives are not redistributed here; the repository license concerns our original materials.
+
+**Next validation.** Record both fast transitions at full rate on repeat flow-through runs; predefine a logging rule and tolerance, then test against untouched runs. To validate a sealed-chamber uptake claim separately, collect aligned inside/outside CO₂, independent tracer or air-exchange readings, a matched blank, and an independent same-run uptake check. Preserve failures and inconclusive results along with passes.
+
+Research direction: Dakota Rain Lock and [CarbonSwarm](https://carbonswarm.dakota-lock.chatgpt.site/). Credit for each original experiment is given in its benchmark. The Cambridge and NIST reanalyses were prepared by Fern.

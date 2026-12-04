@@ -1,0 +1,16 @@
+common plotted coverage: 0.000–777.000 s
+0–750 s equivalent full-concentration lag: 387.465981 s
+nominal uptake: 0.228390264 mol/kg (249 mg assumed)
+window closing at 600 s: 0.227797051
+window closing at 650 s: 0.228199035
+window closing at 700 s: 0.228348131
+window closing at 750 s: 0.228390264
+window closing at 775 s: 0.228373204
+cadence, dense bypass + sparse sorbent; both sparse (range over integer phases)
+10 0.228169609–0.228651294 0.227223221–0.229114748
+30 0.227954979–0.229131034 0.220768135–0.230071310
+60 0.227753004–0.229341881 0.212922803–0.230426732
+120 0.227212592–0.229976380 0.195634181–0.230209156
+normalize at mean bypass, 650–750 s (0.99551927): 0.229418226
+normalize at mean bypass, 700–750 s (0.99508312): 0.229518779
+1 s of fully developed signal: 0.000589446 mol/kg

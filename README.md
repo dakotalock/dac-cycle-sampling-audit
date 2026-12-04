@@ -4,6 +4,8 @@ When a lab can assay only ten of its next fifty cycles, does a humidity reading 
 
 Zhou and colleagues measured 100 successive adsorption cycles of the sorbent COF-999 in Berkeley outdoor air over 20 days. We fit one humidity coefficient on cycles 1–50, froze it, then hid the uptake values from cycles 51–100 except for the selected assays. The sum of all fifty published evaluation readings was **60.06545 mmol CO₂ per gram of sorbent**. This repository estimates that gross uptake total. Net carbon removal would also require measurements of recovered product, operating emissions and durable storage. [Original paper](https://doi.org/10.1038/s41586-024-08080-x) · [Publisher's Figure 4 workbook](https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-024-08080-x/MediaObjects/41586_2024_8080_MOESM5_ESM.xlsx)
 
+**Related public-data checks:** [NIST breakthrough-sampling and Cambridge chamber benchmarks](benchmarks/README.md), with reproducible code, source links and the failed one-minute rule. These are separate secondary analyses, not independent validations of this outdoor campaign.
+
 ## What changed the answer?
 
 | Ten assays in the evaluation period | Uptake readings alone | With the humidity adjustment | Change in RMSE |
