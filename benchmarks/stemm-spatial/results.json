@@ -1,0 +1,281 @@
+{
+  "358": {
+    "status": "literal_fit",
+    "joint_equivalent_interval": [
+      "85/29",
+      "29/9"
+    ],
+    "printed_E_only_fits": [
+      "5/2",
+      "11/4",
+      "3",
+      "13/4",
+      "7/2"
+    ],
+    "literal_joint_fits": [
+      "3"
+    ],
+    "closest_lattice_values": [
+      "3"
+    ],
+    "smallest_absolute_aggregate_adjustment": "0",
+    "necessary_abs_deviation_per_nonreference_weight": "0",
+    "least_duty_loss_cap": "0",
+    "all_on_equivalent_at_duty_threshold": "3",
+    "smallest_drop_in_count_only": 0
+  },
+  "359": {
+    "status": "literal_fit",
+    "joint_equivalent_interval": [
+      "349/200",
+      "351/200"
+    ],
+    "printed_E_only_fits": [
+      "7/4"
+    ],
+    "literal_joint_fits": [
+      "7/4"
+    ],
+    "closest_lattice_values": [
+      "7/4"
+    ],
+    "smallest_absolute_aggregate_adjustment": "0",
+    "necessary_abs_deviation_per_nonreference_weight": "0",
+    "least_duty_loss_cap": "0",
+    "all_on_equivalent_at_duty_threshold": "7/4",
+    "smallest_drop_in_count_only": 0
+  },
+  "360": {
+    "status": "literal_fit",
+    "joint_equivalent_interval": [
+      "65/23",
+      "67/21"
+    ],
+    "printed_E_only_fits": [
+      "5/2",
+      "11/4",
+      "3",
+      "13/4",
+      "7/2"
+    ],
+    "literal_joint_fits": [
+      "3"
+    ],
+    "closest_lattice_values": [
+      "3"
+    ],
+    "smallest_absolute_aggregate_adjustment": "0",
+    "necessary_abs_deviation_per_nonreference_weight": "0",
+    "least_duty_loss_cap": "0",
+    "all_on_equivalent_at_duty_threshold": "3",
+    "smallest_drop_in_count_only": 0
+  },
+  "361": {
+    "status": "literal_fit",
+    "joint_equivalent_interval": [
+      "71/37",
+      "73/35"
+    ],
+    "printed_E_only_fits": [
+      "3/2",
+      "7/4",
+      "2",
+      "9/4",
+      "5/2"
+    ],
+    "literal_joint_fits": [
+      "2"
+    ],
+    "closest_lattice_values": [
+      "2"
+    ],
+    "smallest_absolute_aggregate_adjustment": "0",
+    "necessary_abs_deviation_per_nonreference_weight": "0",
+    "least_duty_loss_cap": "0",
+    "all_on_equivalent_at_duty_threshold": "2",
+    "smallest_drop_in_count_only": 0
+  },
+  "363": {
+    "status": "literal_fit",
+    "joint_equivalent_interval": [
+      "849/200",
+      "851/200"
+    ],
+    "printed_E_only_fits": [
+      "17/4"
+    ],
+    "literal_joint_fits": [
+      "17/4"
+    ],
+    "closest_lattice_values": [
+      "17/4"
+    ],
+    "smallest_absolute_aggregate_adjustment": "0",
+    "necessary_abs_deviation_per_nonreference_weight": "0",
+    "least_duty_loss_cap": "0",
+    "all_on_equivalent_at_duty_threshold": "17/4",
+    "smallest_drop_in_count_only": 0
+  },
+  "366": {
+    "status": "additional_convention_required",
+    "joint_equivalent_interval": [
+      "521/159",
+      "523/157"
+    ],
+    "printed_E_only_fits": [
+      "13/4"
+    ],
+    "literal_joint_fits": [],
+    "closest_lattice_values": [
+      "13/4"
+    ],
+    "smallest_absolute_aggregate_adjustment": "17/636",
+    "necessary_abs_deviation_per_nonreference_weight": "17/4452",
+    "least_duty_loss_cap": "53/785",
+    "all_on_equivalent_at_duty_threshold": "7/2",
+    "smallest_drop_in_count_only": null
+  },
+  "369": {
+    "status": "literal_fit",
+    "joint_equivalent_interval": [
+      "13/4",
+      "341/103"
+    ],
+    "printed_E_only_fits": [
+      "13/4"
+    ],
+    "literal_joint_fits": [
+      "13/4"
+    ],
+    "closest_lattice_values": [
+      "13/4"
+    ],
+    "smallest_absolute_aggregate_adjustment": "0",
+    "necessary_abs_deviation_per_nonreference_weight": "0",
+    "least_duty_loss_cap": "0",
+    "all_on_equivalent_at_duty_threshold": "13/4",
+    "smallest_drop_in_count_only": 0
+  },
+  "370-1": {
+    "status": "literal_fit",
+    "joint_equivalent_interval": [
+      "2599/401",
+      "867/133"
+    ],
+    "printed_E_only_fits": [
+      "13/2"
+    ],
+    "literal_joint_fits": [
+      "13/2"
+    ],
+    "closest_lattice_values": [
+      "13/2"
+    ],
+    "smallest_absolute_aggregate_adjustment": "0",
+    "necessary_abs_deviation_per_nonreference_weight": "0",
+    "least_duty_loss_cap": "0",
+    "all_on_equivalent_at_duty_threshold": "13/2",
+    "smallest_drop_in_count_only": 0
+  },
+  "370-2": {
+    "status": "literal_fit",
+    "joint_equivalent_interval": [
+      "2633/407",
+      "527/81"
+    ],
+    "printed_E_only_fits": [
+      "13/2"
+    ],
+    "literal_joint_fits": [
+      "13/2"
+    ],
+    "closest_lattice_values": [
+      "13/2"
+    ],
+    "smallest_absolute_aggregate_adjustment": "0",
+    "necessary_abs_deviation_per_nonreference_weight": "0",
+    "least_duty_loss_cap": "0",
+    "all_on_equivalent_at_duty_threshold": "13/2",
+    "smallest_drop_in_count_only": 0
+  },
+  "372": {
+    "status": "additional_convention_required",
+    "joint_equivalent_interval": [
+      "1103/161",
+      "1105/159"
+    ],
+    "printed_E_only_fits": [],
+    "literal_joint_fits": [],
+    "closest_lattice_values": [
+      "7"
+    ],
+    "smallest_absolute_aggregate_adjustment": "8/159",
+    "necessary_abs_deviation_per_nonreference_weight": "2/477",
+    "least_duty_loss_cap": "4/477",
+    "all_on_equivalent_at_duty_threshold": "7",
+    "smallest_drop_in_count_only": null
+  },
+  "373": {
+    "status": "literal_fit",
+    "joint_equivalent_interval": [
+      "3243/649",
+      "3245/647"
+    ],
+    "printed_E_only_fits": [
+      "9/2",
+      "19/4",
+      "5",
+      "21/4",
+      "11/2"
+    ],
+    "literal_joint_fits": [
+      "5"
+    ],
+    "closest_lattice_values": [
+      "5"
+    ],
+    "smallest_absolute_aggregate_adjustment": "0",
+    "necessary_abs_deviation_per_nonreference_weight": "0",
+    "least_duty_loss_cap": "0",
+    "all_on_equivalent_at_duty_threshold": "5",
+    "smallest_drop_in_count_only": 0
+  },
+  "375": {
+    "status": "additional_convention_required",
+    "joint_equivalent_interval": [
+      "3651/1045",
+      "3653/1043"
+    ],
+    "printed_E_only_fits": [],
+    "literal_joint_fits": [],
+    "closest_lattice_values": [
+      "15/4"
+    ],
+    "smallest_absolute_aggregate_adjustment": "1033/4172",
+    "necessary_abs_deviation_per_nonreference_weight": "1033/45892",
+    "least_duty_loss_cap": "1033/11473",
+    "all_on_equivalent_at_duty_threshold": "15/4",
+    "smallest_drop_in_count_only": 1
+  },
+  "376": {
+    "status": "literal_fit",
+    "joint_equivalent_interval": [
+      "2909/729",
+      "2911/727"
+    ],
+    "printed_E_only_fits": [
+      "4"
+    ],
+    "literal_joint_fits": [
+      "4"
+    ],
+    "closest_lattice_values": [
+      "4"
+    ],
+    "smallest_absolute_aggregate_adjustment": "0",
+    "necessary_abs_deviation_per_nonreference_weight": "0",
+    "least_duty_loss_cap": "0",
+    "all_on_equivalent_at_duty_threshold": "4",
+    "smallest_drop_in_count_only": 0
+  }
+}
