@@ -1,0 +1,67 @@
+{
+  "source_doi": "10.1038/s41586-024-08080-x",
+  "workbook_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-024-08080-x/MediaObjects/41586_2024_8080_MOESM5_ESM.xlsx",
+  "workbook_sha256": "c066dacabe0c99c3a93c60df0d3781f7db81710b68cd431ad76bdb95dffb9df5",
+  "worksheet": "Fig 4a and 4b",
+  "unit": "mmol CO2 per g sorbent unless marked otherwise",
+  "calibration_cycles": [
+    1,
+    50
+  ],
+  "evaluation_cycles": [
+    51,
+    100
+  ],
+  "calibration_rh_range_percent": [
+    35.3088,
+    51.256
+  ],
+  "evaluation_rh_range_percent": [
+    28.5068,
+    43.466
+  ],
+  "evaluation_cycles_outside_calibration_rh_range": 22,
+  "rh_reading_to_uptake_reading_minutes_range": [
+    47.7504,
+    68.6736
+  ],
+  "intercept": 0.69176794,
+  "slope_per_rh_percentage_point": 0.016023491,
+  "all_cycles_reference_total": 128.32495,
+  "evaluation_reference_total": 60.06545,
+  "rh_only_prediction": 63.190140262,
+  "rh_only_signed_error": 3.124690262,
+  "rh_only_signed_error_percent": 5.202142433,
+  "monotonicity": {
+    "all": {
+      "adjacent_rises": 53,
+      "adjacent_pairs": 99,
+      "max_later_rise_mmol_g": 0.2848,
+      "witness_cycle_ids": [
+        6,
+        44
+      ],
+      "minimum_uniform_tolerance_mmol_g": 0.1424
+    },
+    "calibration": {
+      "adjacent_rises": 22,
+      "adjacent_pairs": 49,
+      "max_later_rise_mmol_g": 0.2848,
+      "witness_cycle_ids": [
+        6,
+        44
+      ],
+      "minimum_uniform_tolerance_mmol_g": 0.1424
+    },
+    "evaluation": {
+      "adjacent_rises": 31,
+      "adjacent_pairs": 49,
+      "max_later_rise_mmol_g": 0.25618,
+      "witness_cycle_ids": [
+        59,
+        65
+      ],
+      "minimum_uniform_tolerance_mmol_g": 0.12809
+    }
+  }
+}

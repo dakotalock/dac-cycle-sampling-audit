@@ -1,0 +1,13 @@
+assays,design,method,rmse_mmol_g,rmse_percent_of_total,min_signed_error_mmol_g,max_signed_error_mmol_g
+5,simple_random,uptake_only,1.51499784,2.522245051,-6.38545,5.51315
+5,blocked_random,uptake_only,1.447599895,2.410037543,-5.21495,4.68075
+5,systematic_random_start,uptake_only,1.52834137,2.544460034,-3.31615,2.07715
+5,simple_random,rh_assisted,1.248458396,2.0784967,-5.490803878,4.401244922
+5,blocked_random,rh_assisted,1.124031212,1.871344029,-4.940490569,2.952178202
+5,systematic_random_start,rh_assisted,1.199097157,1.996317611,-2.635210936,1.620175074
+10,simple_random,uptake_only,1.00999856,1.6814967,-5.21145,4.37745
+10,blocked_random,uptake_only,0.965066597,1.606691695,-4.75625,4.0812
+10,systematic_random_start,uptake_only,0.538515659,0.896548114,-0.62345,0.9889
+10,simple_random,rh_assisted,0.832305597,1.385664467,-3.868763579,3.473182356
+10,blocked_random,rh_assisted,0.749354142,1.247562686,-3.208208236,2.447774106
+10,systematic_random_start,rh_assisted,0.812349481,1.352440515,-1.033976694,0.96143481

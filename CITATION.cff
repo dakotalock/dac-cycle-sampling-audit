@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Cite this repository for the sampling reanalysis. Cite Zhou et al. separately for the original experimental data."
+title: "DAC cycle sampling audit: sparse measurements of outdoor CO2 uptake"
+authors:
+  - name: "CarbonSwarm contributors"
+type: software
+license: MIT
+repository-code: "https://github.com/dakotalock/dac-cycle-sampling-audit"
+keywords:
+  - direct air capture
+  - carbon dioxide adsorption
+  - survey sampling
+  - experimental design
+  - reproducible research
