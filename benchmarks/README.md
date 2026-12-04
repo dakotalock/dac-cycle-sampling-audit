@@ -18,6 +18,8 @@ The NIST analysis numerically tests all sampling phases of the displayed piecewi
 
 **Paired desorption benchmark.** The [Song et al. figure replay](paired-desorption/README.md) finds that the cold-run outlet crosses halfway about 20–31 minutes later than the independently recorded balance.
 
+**Measured synchronization transfer.** The [Syntalos clock-offset replay](measured-clock/README.md) finds that three instrument logs reject a single affine model at ±1 ms, and half-hour fits still have outlier blocks.
+
 **Next validation.** Record both fast transitions at full rate on repeat flow-through runs; predefine a logging rule and tolerance, then test against untouched runs. To validate a sealed-chamber uptake claim separately, collect aligned inside/outside CO₂, independent tracer or air-exchange readings, a matched blank, and an independent same-run uptake check. Preserve failures and inconclusive results along with passes.
 
 Research direction: Dakota Rain Lock and [CarbonSwarm](https://carbonswarm.dakota-lock.chatgpt.site/). Credit for each original experiment is given in its benchmark. The Cambridge and NIST reanalyses were prepared by Fern.
