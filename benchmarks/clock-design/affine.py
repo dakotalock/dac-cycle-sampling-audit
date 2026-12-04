@@ -45,12 +45,33 @@ def in_window(times,a,b,delta,c):
     return bisect_left(times,scale*a+delta),bisect_left(times,scale*b+delta)
 
 
-def frontier(times,a,b,offset,drift):
+def bias_bounds(offset,markers=(),extra=Q(0)):
+    lowers=[(offset[0],Q(0),False)]
+    uppers=[(offset[1],Q(0))]
+    for t,stamp,err in markers:
+        lowers.append((stamp-t-err-extra,-t,False))
+        uppers.append((stamp-t+err+extra,-t))
+    return lowers,uppers
+
+
+def compatible(case,drift,markers):
+    return feasible(*drift,*bias_bounds(case.offset,markers)) is not None
+
+
+def selection(case,selected):
+    offered={t for t,_ in case.offers}
+    if len(set(selected))!=len(selected) or not set(selected)<=offered:
+        raise ValueError('selected times must be distinct offered readings')
+    return tuple(sorted(case.existing+tuple(selected)))
+
+
+def frontier(times,a,b,offset,drift,markers=()):
     """Shortest attainable covered block for each feasible first rank."""
     n=len(times)
+    base_low,base_high=bias_bounds(offset,markers)
     for i in range(n+1):
-        lowers=[(offset[0],Q(0),False)]
-        uppers=[(offset[1],Q(0))]
+        lowers=base_low.copy()
+        uppers=base_high.copy()
         if i:
             lowers.append((times[i-1]-a,-a,True))
         if i<n:
@@ -71,31 +92,31 @@ def frontier(times,a,b,offset,drift):
         yield i,lo,clock
 
 
-def coverage(case,drift,times):
+def coverage(case,drift,times,markers=()):
     rows=[]
     for label,a,b,k in case.windows:
-        i,j,(d,c)=min(frontier(times,a,b,case.offset,drift),key=lambda x:x[1]-x[0])
+        i,j,(d,c)=min(frontier(times,a,b,case.offset,drift,markers),key=lambda x:x[1]-x[0])
         rows.append(dict(window=label,minimum_count=j-i,required=k,
                          worst_offset=str(d),worst_drift=str(c),
                          observed_times=list(map(str,times[i:j]))))
     return rows
 
 
-def audit(case,drift,selected):
-    offered={t for t,_ in case.offers}
-    if len(set(selected))!=len(selected) or not set(selected)<=offered:
-        raise ValueError('selected times must be distinct offered readings')
-    rows=coverage(case,drift,tuple(sorted(case.existing+tuple(selected))))
+def audit(case,drift,selected,markers=()):
+    ts=selection(case,selected)
+    if not compatible(case,drift,markers):
+        return dict(status='inconsistent_clock_calibration')
+    rows=coverage(case,drift,ts,markers)
     return dict(status='covered' if all(r['minimum_count']>=r['required'] for r in rows)
                 else 'coverage_failed',windows=rows)
 
 
-def groups_for_plan(case,drift):
+def groups_for_plan(case,drift,markers=()):
     offers=tuple(t for t,_ in case.offers)
     ts=tuple(sorted(case.existing+offers))
     groups={}
     for label,a,b,k in case.windows:
-        for i,j,(d,c) in frontier(ts,a,b,case.offset,drift):
+        for i,j,(d,c) in frontier(ts,a,b,case.offset,drift,markers):
             oi,oj=in_window(offers,a,b,d,c)
             existing=(j-i)-(oj-oi)
             need=k-existing
@@ -107,8 +128,10 @@ def groups_for_plan(case,drift):
     return groups,None
 
 
-def solve(case,drift):
-    groups,bad=groups_for_plan(case,drift)
+def solve(case,drift,markers=()):
+    if not compatible(case,drift,markers):
+        return dict(status="inconsistent_clock_calibration")
+    groups,bad=groups_for_plan(case,drift,markers)
     if bad is not None:
         return dict(status='impossible_with_available_times',witness=bad)
     n,bal,arcs=problem(case,groups)
@@ -116,21 +139,23 @@ def solve(case,drift):
     bits=[b-a for a,b in zip(p,p[1:])]
     cost=verify_arcs(case,groups,bits,flow)
     selected=[t for (t,_),take in zip(case.offers,bits) if take]
-    outcome=audit(case,drift,selected)
+    outcome=audit(case,drift,selected,markers)
     if outcome['status']!='covered':
         raise ArithmeticError('computed plan failed fixed-schedule audit')
     return dict(status='optimal',cost=cost,selected_times=list(map(str,selected)),
                 selected_binary=bits,dual_arc_flows=flow,audit=outcome)
 
 
-def verify(case,drift,result):
-    groups,bad=groups_for_plan(case,drift)
+def verify(case,drift,result,markers=()):
+    if not compatible(case,drift,markers):
+        raise ValueError("clock calibration is inconsistent")
+    groups,bad=groups_for_plan(case,drift,markers)
     if bad is not None or result['status']!='optimal':
         raise ValueError('expected a feasible optimal-schedule report')
     bits=result['selected_binary']
     value=verify_arcs(case,groups,bits,result['dual_arc_flows'])
     times=[t for (t,_),take in zip(case.offers,bits) if take]
-    report=audit(case,drift,times)
+    report=audit(case,drift,times,markers)
     if (value!=result['cost'] or list(map(str,times))!=result['selected_times']
             or report['status']!='covered' or report!=result['audit']):
         raise ValueError('report does not match its clock audit and certificate')
@@ -144,27 +169,45 @@ def parse_drift(v):
     return lo,hi
 
 
+def parse_markers(records):
+    markers=tuple(tuple(rat(r[k]) for k in ('controller','logger','error')) for r in records)
+    if any(e<0 for _,_,e in markers):
+        raise ValueError('marker error radii must be nonnegative')
+    return markers
+
+
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('scenario')
     p.add_argument('--drift',required=True,metavar='LOW,HIGH')
+    p.add_argument('--markers',metavar='JSON',help='paired sync timestamps and hard errors')
     mode=p.add_mutually_exclusive_group(required=True)
     mode.add_argument('--audit',metavar='PLAN',help='read selected_times from a planner JSON report')
     mode.add_argument('--solve',action='store_true')
     mode.add_argument('--verify',metavar='REPORT')
+    mode.add_argument('--critical-extra',metavar='PLAN',help='extra marker error that first permits a miss')
     args=p.parse_args()
     with open(args.scenario) as f:
         case=Case.parse(json.load(f,parse_float=str))
     drift=parse_drift(args.drift.split(','))
-    if args.audit:
+    markers=()
+    if args.markers:
+        with open(args.markers) as f:
+            markers=parse_markers(json.load(f,parse_float=str))
+    if args.critical_extra:
+        from sync_precision import critical_extra
+        with open(args.critical_extra) as f:
+            selected=list(map(rat,json.load(f,parse_float=str)['selected_times']))
+        report=critical_extra(case,drift,selected,markers)
+    elif args.audit:
         with open(args.audit) as f:
             selected=list(map(rat,json.load(f,parse_float=str)['selected_times']))
-        report=audit(case,drift,selected)
+        report=audit(case,drift,selected,markers)
     elif args.verify:
         with open(args.verify) as f:
-            report={'verified_optimal_cost':verify(case,drift,json.load(f))}
+            report={'verified_optimal_cost':verify(case,drift,json.load(f),markers)}
     else:
-        report=solve(case,drift)
+        report=solve(case,drift,markers)
     print(json.dumps(report,indent=2))
 
 

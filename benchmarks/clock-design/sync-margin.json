@@ -1,0 +1,11 @@
+{
+  "status": "threshold",
+  "critical_extra": "7/10",
+  "safe_at_equality": true,
+  "witness": null,
+  "limiting_clock": {
+    "window": "after",
+    "offset": "1",
+    "drift": "0"
+  }
+}

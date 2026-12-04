@@ -1,0 +1,85 @@
+{
+  "status": "optimal",
+  "cost": 4,
+  "selected_times": [
+    "1/2",
+    "3/2",
+    "13/2",
+    "15/2"
+  ],
+  "selected_binary": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0
+  ],
+  "dual_arc_flows": [
+    0,
+    3,
+    0,
+    2,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    3,
+    0,
+    3,
+    0,
+    2,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    3,
+    2,
+    2
+  ],
+  "audit": {
+    "status": "covered",
+    "windows": [
+      {
+        "window": "before",
+        "minimum_count": 2,
+        "required": 2,
+        "worst_offset": "1/4",
+        "worst_drift": "0",
+        "observed_times": [
+          "1/2",
+          "3/2"
+        ]
+      },
+      {
+        "window": "after",
+        "minimum_count": 2,
+        "required": 2,
+        "worst_offset": "1/4",
+        "worst_drift": "0",
+        "observed_times": [
+          "13/2",
+          "15/2"
+        ]
+      }
+    ]
+  }
+}

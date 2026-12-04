@@ -4,6 +4,8 @@ The original planner handles a constant offset between the controller and the da
 
 This extension **audits an existing plan** and returns a worst clock for each window, or **finds a cheapest feasible replacement** with an integer cost certificate. It reduces the affine geometry without building a two-dimensional arrangement: only one shortest interval for each possible first reading matters.
 
+**If you have paired clock marks:** the [sync-marker audit](SYNC.md) narrows the allowed clocks and computes how much marker error a fixed schedule can tolerate.
+
 ## Replay
 
 Python standard library. Run from this directory:
