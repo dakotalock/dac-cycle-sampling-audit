@@ -1,0 +1,253 @@
+{
+  "early_only": {
+    "max_delay": 8,
+    "a": {
+      "stop": 8,
+      "profile": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "observed": 9
+    },
+    "b": {
+      "stop": 7,
+      "profile": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "observed": 8
+    },
+    "calibrations": [
+      {
+        "stop": 2,
+        "profile": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "fraction_band": [
+          "1/2",
+          "1/2"
+        ]
+      }
+    ]
+  },
+  "early_plus_late": {
+    "max_delay": 8,
+    "a": {
+      "stop": 8,
+      "profile": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "observed": 9
+    },
+    "b": {
+      "stop": 7,
+      "profile": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "observed": 8
+    },
+    "calibrations": [
+      {
+        "stop": 2,
+        "profile": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "fraction_band": [
+          "1/2",
+          "1/2"
+        ]
+      },
+      {
+        "stop": 8,
+        "profile": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "fraction_band": [
+          "1/2",
+          "3/5"
+        ]
+      }
+    ]
+  },
+  "both_uncertain": {
+    "max_delay": 8,
+    "a": {
+      "stop": 8,
+      "profile": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "observed": 9
+    },
+    "b": {
+      "stop": 7,
+      "profile": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "observed": 8
+    },
+    "calibrations": [
+      {
+        "stop": 2,
+        "profile": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "fraction_band": [
+          "49/100",
+          "51/100"
+        ]
+      },
+      {
+        "stop": 8,
+        "profile": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "fraction_band": [
+          "1/2",
+          "3/5"
+        ]
+      }
+    ]
+  },
+  "late_boundary": {
+    "max_delay": 8,
+    "a": {
+      "stop": 8,
+      "profile": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "observed": 9
+    },
+    "b": {
+      "stop": 7,
+      "profile": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "observed": 8
+    },
+    "calibrations": [
+      {
+        "stop": 2,
+        "profile": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "fraction_band": [
+          "1/2",
+          "1/2"
+        ]
+      },
+      {
+        "stop": 8,
+        "profile": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "fraction_band": [
+          "1/2",
+          "5/8"
+        ]
+      }
+    ]
+  }
+}

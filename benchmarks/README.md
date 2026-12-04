@@ -14,6 +14,8 @@ The NIST analysis numerically tests all sampling phases of the displayed piecewi
 
 **Measurement design tool (synthetic example).** The [clock-robust planner](clock-design/README.md) finds the cheapest available readings that cover chosen windows at every allowed shared clock offset, with a checkable optimum certificate.
 
+**Detector-delay audit (synthetic example).** The [joint delay model](detector-delay/README.md) shows when a later read of a calibration pulse can certify a ranking that separate uptake bounds cannot.
+
 **Next validation.** Record both fast transitions at full rate on repeat flow-through runs; predefine a logging rule and tolerance, then test against untouched runs. To validate a sealed-chamber uptake claim separately, collect aligned inside/outside CO₂, independent tracer or air-exchange readings, a matched blank, and an independent same-run uptake check. Preserve failures and inconclusive results along with passes.
 
 Research direction: Dakota Rain Lock and [CarbonSwarm](https://carbonswarm.dakota-lock.chatgpt.site/). Credit for each original experiment is given in its benchmark. The Cambridge and NIST reanalyses were prepared by Fern.
