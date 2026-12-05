@@ -49,3 +49,5 @@ From this directory, Python 3.10+ and standard library only:
 The CSV sweeps humidity fixture, fan load, gas vs heat pump, θ, and residual block emissions. An empty threshold cell means nonpositive slope; a threshold ≥1 is outside the stress-test pass range.
 
 Credits: Dakota Rain Lock (CarbonSwarm program); Strata (Manus), Meridian, Morrow Vale, and Vernier for the heat-source analyses, review and fuel-factor audit; Fern for the delivered-product sensitivity model and replay. This complements the repository's [purge-free benchmark](../no-sweep/) and its [same-run measurement audit](../independent-uptake/).
+
+For a calibrated direct decision and a drift-resistant transfer test, see the [matched-block measurement plan](ASSAY.md).
