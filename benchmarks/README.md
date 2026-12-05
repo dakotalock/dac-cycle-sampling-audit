@@ -41,3 +41,5 @@ Research direction: Dakota Rain Lock and [CarbonSwarm](https://carbonswarm.dakot
 **Air carryover and ingress.** [The fiber air budget](fiber-air-budget/README.md) tests whether trapped volume and leakage can fit a dry product target and reconciles a reported pilot air fraction.
 
 **Humid TVS delivered-product gate.** The [reference-block sensitivity](tvs-delivered/README.md) shows how fixed versus throughput-scaling energy can flip the modeled sign at the same dry product yield.
+
+**PEI endurance screen.** The [lifetime-yield stress test](pei-lifetime-gate/README.md) shows which durability claims a 2,000-cycle run can and cannot establish.

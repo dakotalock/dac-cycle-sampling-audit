@@ -1,0 +1,7 @@
+tail loss | remaining fraction at 2000 | observed mol/kg | cycles to swap | lifetime mol/kg
+ .000033 | 0.93612984 | 1354.82 |  21005 | 10606.37
+   .0001 | 0.93612984 | 1354.82 |   8272 | 4408.03
+    .001 | 0.93612984 | 1354.82 |   2627 | 1660.17
+other=0: sorbent=6.4920 kg/t; net fraction=0.96105; gross=$83.67; net=$87.06; required mol/kg=2931.08
+other=50: sorbent=6.4920 kg/t; net fraction=0.96105; gross=$133.67; net=$139.09; required mol/kg=8458.61
+95% observed retention: symmetric relative hard error ceiling 0.735% per endpoint for the prefix target
