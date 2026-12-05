@@ -29,3 +29,5 @@ Research direction: Dakota Rain Lock and [CarbonSwarm](https://carbonswarm.dakot
 **Independent uptake source audit.** [Unscaled gas vs. liquid carbon](independent-uptake/README.md) identifies a promising pilot with both measurement streams, documents why the published calibration does not validate uptake independently, and bounds the missing exhaust coverage in an illustrative validation design.
 
 **Capture versus recovery for hollow fibers.** [A hot-water cycling audit](fiber-recovery/README.md) separates feed CO₂ not captured from uptake not released and bounds when a longer regeneration stage could improve throughput.
+
+**Gas-delivery break-even.** [The fiber fan audit](fiber-fan/README.md) quantifies how added path resistance or reduced fan efficiency can erase a recovery gain.

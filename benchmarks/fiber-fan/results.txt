@@ -1,0 +1,11 @@
+400 dry ppm, 22 C, dry partial pressure 101325 Pa: 0.727 g/m3
+  100 Pa at 70% fan efficiency: 80.29 -> 69.99 kWh/t released
+400 dry ppm, 22 C, dry partial pressure 84000 Pa: 0.603 g/m3
+  100 Pa at 70% fan efficiency: 96.85 -> 84.43 kWh/t released
+Added path pressure before losing the fan-intensity gain:
+  baseline  50 Pa:   7.35 Pa (70% -> 70%);   3.26 Pa (70% -> 65%)
+  baseline 100 Pa:  14.71 Pa (70% -> 70%);   6.51 Pa (70% -> 65%)
+  baseline 200 Pa:  29.41 Pa (70% -> 70%);  13.03 Pa (70% -> 65%)
+  baseline 500 Pa:  73.53 Pa (70% -> 70%);  32.56 Pa (70% -> 65%)
+100 Pa baseline, recovery hard bounds 67-69% and 77-79%, fans 70% -> 65%: 3.62 Pa guaranteed headroom
+100 Pa baseline, proposed arm adds 20 Pa at equal fan efficiency: 83.99 kWh/t released
