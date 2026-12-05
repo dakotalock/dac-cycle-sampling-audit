@@ -1,0 +1,12 @@
+VPD: 121 purity samples; volumes with (27, 28, 30, 27, 29) samples.
+95% timing: worksheet 20.513 min, raster 18.25–18.54 min (approximate).
+Volume trace | final mL | extra mL routed away, worksheet versus raster timing
+1 | 1580 | 83.1–90.8
+2 | 1600 | 118.9–129.3
+3 | 1650 | 102.3–112.1
+4 | 1550 | 117.4–127.6
+5 | 1610 | 95.1–102.6
+ESA: 140 plotted indices; first 100 consecutive, then 110–500 by tens.
+ESA worksheet 1/100/500 uptake: 6.59/6.32/6.16 mmol/g.
+ESA worksheet 1→100 endpoint decline: 4.097%.
+Neither workbook certifies cycle-level qualified product.

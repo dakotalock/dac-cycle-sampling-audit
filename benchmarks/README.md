@@ -43,3 +43,5 @@ Research direction: Dakota Rain Lock and [CarbonSwarm](https://carbonswarm.dakot
 **Humid TVS delivered-product gate.** The [reference-block sensitivity](tvs-delivered/README.md) shows how fixed versus throughput-scaling energy can flip the modeled sign at the same dry product yield.
 
 **PEI endurance screen.** The [lifetime-yield stress test](pei-lifetime-gate/README.md) shows which durability claims a 2,000-cycle run can and cannot establish.
+
+**Public product provenance:** The [vapor-purge workbook audit](vpd-purity-pairing/) found a roughly two-minute discrepancy in the 95% purity timing between published artifacts.
