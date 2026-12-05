@@ -76,3 +76,5 @@ See [Research credits and provenance](RESEARCH-CREDITS.md) for the original GPT-
 **Durability tool:** [DAC Endurance Ledger](tools/endurance-ledger/) bounds cumulative on-spec yield and tracks uncertain replacement separately from actual retirement.
 
 **Formal research:** [CarbonSwarm Lean corpus pilot](benchmarks/lean-corpus-pilot/) links engineering questions to pinned proof receipts and independent Lean replay.
+
+**Regeneration screening:** [Unequal-batch purity assay design](benchmarks/pooled-purity-assays/) tests when fewer assays can still decide heat efficiency.
