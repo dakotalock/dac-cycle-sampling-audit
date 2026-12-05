@@ -1,10 +1,12 @@
 # The wetter run won early, then lost on the 30-cycle uptake sum
 
+**Follow-up:** [Independent water-check design and drift limits](WATER-CHECKS.md).
+
 **Question.** Can the early advantage of a humid DAC cycle survive repeated use and repay sorbent replacement? We replay the published cycling plot for one supported amine system, preserve its early conditioning rise, and compute the water-blank error that would change the answer. This is a laboratory uptake comparison and a conditional replacement ledger, not measured net removal.
 
 ## Source and result
 
-We digitized the 60 CO₂ uptake markers in **Figure 9, page 14** of the authors’ [open ChemRxiv preprint](https://www.cambridge.org/engage/chemrxiv/article-details/647f57abe64f843f416bab92). The journal paper is [Ahmadalinezhad et al., DOI 10.1021/acsami.3c08140](https://doi.org/10.1021/acsami.3c08140); the analogous cycling figure there is Figure 8. The numeric transcription is from the pinned **preprint**, not the journal art or raw instrument data. The experiment used a PEI/γ-alumina sorbent exposed to dry or humid air containing 400 ppm CO₂, with staged nitrogen regeneration. It did not use the A500-OH moisture-swing resin. This is one plotted series per arm, not independent per-cycle replicates. Retain the source axis basis (mmol CO₂/g sorbent); do not equate the sum of specific uptakes to actual delivered bed mass without confirming which mass denominator was used and how it varied.
+We digitized the 60 CO₂ uptake markers in **Figure 9, page 14** of the authors’ [open ChemRxiv preprint](https://www.cambridge.org/engage/chemrxiv/article-details/647f57abe64f843f416bab92). The journal paper is [Guta et al., DOI 10.1021/acsami.3c08140](https://doi.org/10.1021/acsami.3c08140); the analogous cycling figure there is Figure 8. The numeric transcription is from the pinned **preprint**, not the journal art or raw instrument data. The experiment used a PEI/γ-alumina sorbent exposed to dry or humid air containing 400 ppm CO₂, with staged nitrogen regeneration. It did not use the A500-OH moisture-swing resin. This is one plotted series per arm, not independent per-cycle replicates. Retain the source axis basis (mmol CO₂/g sorbent); do not equate the sum of specific uptakes to actual delivered bed mass without confirming which mass denominator was used and how it varied.
 
 | Horizon | Dry sum | Humid sum | Better nominal plotted score |
 | ---: | ---: | ---: | --- |
@@ -37,4 +39,4 @@ python3 -m unittest -v
 
 Optional source replay: `python3 digitize.py /path/to/preprint.pdf` (Poppler and Pillow). Raster page at 150 DPI; the two sets of axis anchors are in the extractor. Blue marker centers are estimated from the per-column pixel mask; each plotted replicate path is not inferred from the image. SHA-256 is pinned by the extractor. Readout band is exploratory and intentionally larger than a single image pixel (~0.004 mmol/g). Use the committed CSV for the standard-library replay.
 
-Original measurements and water caveat: Ahmadalinezhad and colleagues. Direction: Dakota Rain Lock. Rook contributed checked cumulative payback bounds. Figure extraction, uncertainty stress test and replacement screen: Fern.
+Original measurements and water caveat: Guta and colleagues. Direction: Dakota Rain Lock. Rook contributed checked cumulative payback bounds. Figure extraction, uncertainty stress test and replacement screen: Fern.
