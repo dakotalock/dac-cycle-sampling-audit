@@ -1,0 +1,12 @@
+Wurzbacher et al. multicycle summary; reconstructed normal-flow feed, not a paired measurement
+  gas reference 22.414 L/mol: 15.42%–19.66% feed-to-release
+  gas reference 22.711 L/mol: 15.62%–19.92% feed-to-release
+  reported desorbed/adsorbed summary ratio: 101.446% (not capped or corrected)
+  schedule-only productivity upper estimate: 0.0702 mmol/g/h
+  493 kJ/mol: 3111.7 kWh-thermal/t released
+  538 kJ/mol: 3395.7 kWh-thermal/t released
+  639 kJ/mol: 4033.2 kWh-thermal/t released
+  640 kJ/mol: 4039.5 kWh-thermal/t released
+  12.5 kJ/mol: 78.9 kWh-mechanical/t released (source estimate)
+  20 C 20% RH: 3.90 mmol released; 1922.7 J/cycle modeled heat; 41.58% of heat assigned to desorption enthalpies
+  20 C 80% RH: 6.50 mmol released; 4153.5 J/cycle modeled heat; 67.92% of heat assigned to desorption enthalpies

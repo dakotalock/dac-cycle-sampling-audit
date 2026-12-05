@@ -33,3 +33,5 @@ Research direction: Dakota Rain Lock and [CarbonSwarm](https://carbonswarm.dakot
 **Gas-delivery break-even.** [The fiber fan audit](fiber-fan/README.md) quantifies how added path resistance or reduced fan efficiency can erase a recovery gain.
 
 **Product-purity boundary.** [The fiber product audit](fiber-product/README.md) bounds nitrogen dilution, pooled-stream cleanup work and the relative collection yield needed to preserve a release gain.
+
+**Purge-free product benchmark.** [The vacuum/steam evidence audit](no-sweep/README.md) separates measured high purity from feed recovery and modeled energy in lab and field sources.
