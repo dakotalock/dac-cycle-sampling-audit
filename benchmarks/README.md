@@ -45,3 +45,5 @@ Research direction: Dakota Rain Lock and [CarbonSwarm](https://carbonswarm.dakot
 **PEI endurance screen.** The [lifetime-yield stress test](pei-lifetime-gate/README.md) shows which durability claims a 2,000-cycle run can and cannot establish.
 
 **Public product provenance:** The [vapor-purge workbook audit](vpd-purity-pairing/) found a roughly two-minute discrepancy in the 95% purity timing between published artifacts.
+
+**Thermal buffer sizing:** The [hourly heat-gap benchmark](thermal-gap/README.md) compares fixed and adaptive cycle scheduling at equal modeled output.
