@@ -35,3 +35,5 @@ Research direction: Dakota Rain Lock and [CarbonSwarm](https://carbonswarm.dakot
 **Product-purity boundary.** [The fiber product audit](fiber-product/README.md) bounds nitrogen dilution, pooled-stream cleanup work and the relative collection yield needed to preserve a release gain.
 
 **Purge-free product benchmark.** [The vacuum/steam evidence audit](no-sweep/README.md) separates measured high purity from feed recovery and modeled energy in lab and field sources.
+
+**COF-1000 sampling transfer.** [The lab-outlet replay](cof-transfer/README.md) quantifies phase and nominal-inlet sensitivity, without treating derived outdoor uptake as an independent reference.
