@@ -27,3 +27,5 @@ The NIST analysis numerically tests all sampling phases of the displayed piecewi
 Research direction: Dakota Rain Lock and [CarbonSwarm](https://carbonswarm.dakota-lock.chatgpt.site/). Credit for each original experiment is given in its benchmark. The Cambridge and NIST reanalyses were prepared by Fern.
 
 **Independent uptake source audit.** [Unscaled gas vs. liquid carbon](independent-uptake/README.md) identifies a promising pilot with both measurement streams, documents why the published calibration does not validate uptake independently, and bounds the missing exhaust coverage in an illustrative validation design.
+
+**Capture versus recovery for hollow fibers.** [A hot-water cycling audit](fiber-recovery/README.md) separates feed CO₂ not captured from uptake not released and bounds when a longer regeneration stage could improve throughput.

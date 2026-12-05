@@ -1,0 +1,9 @@
+Conservative display rounding: final R/F <= 68.5%, R/A >= 97.5%
+Maximum apparent regeneration shortfall: 1.756 feed percentage points
+Independent relative-stress sensitivity (not metrological uncertainties):
+  0%: at least 94.424% of the gap is before uptake
+  2%: at least 85.321% of the gap is before uptake
+  5%: at least 70.947% of the gap is before uptake
+  10%: at least 44.860% of the gap is before uptake
+Adversarial tie stress: 9.057% per amount
+Perfect-release productivity headroom: 1.231 min
