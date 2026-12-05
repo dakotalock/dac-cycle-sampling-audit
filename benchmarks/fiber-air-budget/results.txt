@@ -1,0 +1,14 @@
+90% retained fiber CO2: 8.0784 std cm3; 95% air budget: 0.4252 std cm3
+void_ml,dry_mbar,residual_std_cm3,remaining_mean_leak_sccm
+5,10,0.0452,0.02923
+5,25,0.1130,0.02401
+5,50,0.2260,0.01532
+10,10,0.0904,0.02575
+10,25,0.2260,0.01532
+10,50,0.4521,-0.00207
+20,10,0.1808,0.01880
+20,25,0.4521,-0.00207
+20,50,0.9042,-0.03685
+Pilot, fixed CO2 and 2% existing product from residual air:
+50% existing purity: overall air cut 94.74%; residual uses 76.00% of new budget; leak cut 98.68%
+55% existing purity: overall air cut 93.57%; residual uses 69.09% of new budget; leak cut 97.92%

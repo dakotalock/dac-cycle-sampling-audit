@@ -37,3 +37,5 @@ Research direction: Dakota Rain Lock and [CarbonSwarm](https://carbonswarm.dakot
 **Purge-free product benchmark.** [The vacuum/steam evidence audit](no-sweep/README.md) separates measured high purity from feed recovery and modeled energy in lab and field sources.
 
 **COF-1000 sampling transfer.** [The lab-outlet replay](cof-transfer/README.md) quantifies phase and nominal-inlet sensitivity, without treating derived outdoor uptake as an independent reference.
+
+**Air carryover and ingress.** [The fiber air budget](fiber-air-budget/README.md) tests whether trapped volume and leakage can fit a dry product target and reconciles a reported pilot air fraction.
