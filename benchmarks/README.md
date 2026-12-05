@@ -39,3 +39,5 @@ Research direction: Dakota Rain Lock and [CarbonSwarm](https://carbonswarm.dakot
 **COF-1000 sampling transfer.** [The lab-outlet replay](cof-transfer/README.md) quantifies phase and nominal-inlet sensitivity, without treating derived outdoor uptake as an independent reference.
 
 **Air carryover and ingress.** [The fiber air budget](fiber-air-budget/README.md) tests whether trapped volume and leakage can fit a dry product target and reconciles a reported pilot air fraction.
+
+**Humid TVS delivered-product gate.** The [reference-block sensitivity](tvs-delivered/README.md) shows how fixed versus throughput-scaling energy can flip the modeled sign at the same dry product yield.
