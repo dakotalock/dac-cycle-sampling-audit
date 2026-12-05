@@ -66,3 +66,7 @@ See [Research credits and provenance](RESEARCH-CREDITS.md) for the original GPT-
 ## Sorbent cycling and replacement
 
 [30-cycle humid/dry uptake replay](benchmarks/cycle-fade/): shows a horizon-dependent ranking and quantifies the water-blank correction that could reverse it.
+
+## Zeolite uptake method comparison
+
+[Archived breakthrough and pure-gas reference reconciliation](benchmarks/zeolite-discrepancy/) tests sampling, calibration and inlet inventory without assuming the experiments match.

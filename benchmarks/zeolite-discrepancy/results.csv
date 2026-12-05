@@ -1,0 +1,4 @@
+sample,n_nodes,first_nominal_saturation_min,pwl_mmol_g,pure_400ppm_mmol_g,pure_1bar_mmol_g,all_inlet_mmol_g,min_ppm_for_monotone_compatibility,lo_mmol_g_at_10ppm,hi_mmol_g_at_10ppm,min_common_flow_scale,max_common_flow_scale,min_tail_hours_if_nondecreasing_at_nominal_flow
+Z-5A,90,320.975610,0.151181,0.501290,5.790209,0.262391,6.697460,0.144026,0.156795,3.197103,3.480552,280.940465
+HZ-5A-APTMS,337,1473.756098,2.702585,0.424627,1.162298,3.011919,8.083141,2.637057,2.726647,0.155732,0.161023,
+HZ-5A-TMPED,332,1208.780488,1.387383,,0.563013,2.470387,7.852194,1.333717,1.419071,,,
