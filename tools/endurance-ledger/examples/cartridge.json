@@ -1,0 +1,14 @@
+{
+  "schema":"dac-endurance-1",
+  "evidence":"synthetic",
+  "state":"retired",
+  "cartridge":"Small numerical fixture — not an actual cartridge",
+  "cycles_csv":"cycles.csv",
+  "mass_kg_lo":"0.98",
+  "mass_kg_hi":"1.02",
+  "retention_cutoff":"0.50",
+  "target_mol_per_kg":"2",
+  "retirement_reason":"Synthetic end-of-run decision after five cycles",
+  "missing_product_cap_mol":"0.55",
+  "missing_product_cap_basis":"Toy hard upper bound for the unmeasured fourth cycle"
+}
