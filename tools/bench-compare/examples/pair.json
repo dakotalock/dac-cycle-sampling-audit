@@ -1,0 +1,12 @@
+{
+  "schema": "carbon-lab-pair-1",
+  "evidence": "synthetic",
+  "rig": "Illustrative TVS bench fixture only",
+  "boundary": "Dry product at collection inlet; fan, vacuum, other electric and externally supplied regeneration heat during each full block",
+  "intervention": "8-minute example block versus 10-minute baseline; illustrative shortened regeneration",
+  "purity_target_mol_pct": "95.0",
+  "minimum_candidate_throughput_fraction": "1.00",
+  "prices": {"currency":"USD", "per_kwh_e":"0.12", "per_kwh_th":"0.04"},
+  "baseline": {"label":"baseline", "start":"2026-01-01T00:00:00Z", "end":"2026-01-01T00:10:00Z", "gas_csv":"baseline-gas.csv", "utility_csv":"baseline-utility.csv"},
+  "candidate": {"label":"shorter heating", "start":"2026-01-01T02:00:00Z", "end":"2026-01-01T02:08:00Z", "gas_csv":"candidate-gas.csv", "utility_csv":"candidate-utility.csv"}
+}

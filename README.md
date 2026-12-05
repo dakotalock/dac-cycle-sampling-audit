@@ -70,3 +70,5 @@ See [Research credits and provenance](RESEARCH-CREDITS.md) for the original GPT-
 ## Zeolite uptake method comparison
 
 [Archived breakthrough and pure-gas reference reconciliation](benchmarks/zeolite-discrepancy/) tests sampling, calibration and inlet inventory without assuming the experiments match.
+
+**Lab tool:** [DAC Bench Comparator](tools/bench-compare/) compares qualified product throughput and utility intensity across two matched run exports. Includes a synthetic demo, not a lab validation.
