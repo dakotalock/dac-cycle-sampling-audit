@@ -1,0 +1,9 @@
+Nominal dry pooled desorption; all reported carbon assigned to pooling window.
+13 min: CO2=8.976 standard cm3; N2=13000 standard cm3; dry CO2=690.0 ppm
+15 min: CO2=8.976 standard cm3; N2=15000 standard cm3; dry CO2=598.0 ppm
+All CO2 at 95%: at most 0.472 standard cm3 inert; 0.0283 s unchanged purge
+Minimum purge inert exclusion from product: 99.99637%
+Ideal reversible cleanup to 95%, retaining 90% of inlet CO2: 121.03 kWh/t product CO2
+Ideal reversible cleanup to 95%, retaining 95% of inlet CO2: 122.55 kWh/t product CO2
+Ideal reversible cleanup to 95%, retaining 100% of inlet CO2: 124.99 kWh/t product CO2
+Cleanup retention ratio needed to preserve gain from 68% to 78% release: 87.1795%

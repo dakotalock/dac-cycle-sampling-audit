@@ -31,3 +31,5 @@ Research direction: Dakota Rain Lock and [CarbonSwarm](https://carbonswarm.dakot
 **Capture versus recovery for hollow fibers.** [A hot-water cycling audit](fiber-recovery/README.md) separates feed CO₂ not captured from uptake not released and bounds when a longer regeneration stage could improve throughput.
 
 **Gas-delivery break-even.** [The fiber fan audit](fiber-fan/README.md) quantifies how added path resistance or reduced fan efficiency can erase a recovery gain.
+
+**Product-purity boundary.** [The fiber product audit](fiber-product/README.md) bounds nitrogen dilution, pooled-stream cleanup work and the relative collection yield needed to preserve a release gain.
