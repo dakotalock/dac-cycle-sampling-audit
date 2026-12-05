@@ -1,5 +1,7 @@
 # A first public-data check of the CarbonSwarm chamber model
 
+**Follow-up:** [Signed below-ambient endpoint test](SIGNED-FLOOR.md) gives a conditional dilution screen without assuming nonnegative excess or a measured leak rate.
+
 ## Verdict
 
 I reproduced a clear **concentration** contrast from published, minute-by-minute chamber data. This archive does **not** qualify as an independent benchmark for the CarbonSwarm tracer-retention solver. I could not independently bound air exchange or check simultaneous sorbent uptake in the analyzed runs, and the current solver assumes nonnegative excess above an independently known exterior background. The published concentration traces alone do not supply that background. These findings do not refute the authors' sorption evidence or establish a new uptake estimate.
