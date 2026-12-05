@@ -1,0 +1,8 @@
+Illustration only: observed mean 168 +/- 2 ppm; local bounds [0,400] ppm
+   0% unmeasured: [166.00, 170.00] ppm
+   5% unmeasured: [157.70, 181.50] ppm
+  10% unmeasured: [149.40, 193.00] ppm
+  20% unmeasured: [132.80, 216.00] ppm
+measured width  0 ppm: max missing = 8.400%
+measured width  4 ppm: max missing = 7.475%
+measured width 20 ppm: max missing = 3.579%
