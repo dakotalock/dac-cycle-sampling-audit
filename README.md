@@ -74,3 +74,5 @@ See [Research credits and provenance](RESEARCH-CREDITS.md) for the original GPT-
 **Lab tool:** [DAC Bench Comparator](tools/bench-compare/) compares qualified product throughput and utility intensity across two matched run exports. Includes a synthetic demo, not a lab validation.
 
 **Durability tool:** [DAC Endurance Ledger](tools/endurance-ledger/) bounds cumulative on-spec yield and tracks uncertain replacement separately from actual retirement.
+
+**Formal research:** [CarbonSwarm Lean corpus pilot](benchmarks/lean-corpus-pilot/) links engineering questions to pinned proof receipts and independent Lean replay.
