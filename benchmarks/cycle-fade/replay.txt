@@ -1,0 +1,7 @@
+first nominal dry-lead horizon 15
+last robust humid-lead, first robust dry-lead under plot stress 12 17
+30-cycle humid minus dry -2.929600 -3.529600 -2.329600
+humid-only mean upward correction to tie, nominal; after best-case plot shift 0.097653 0.077653
+that mass correction for 25 mg 0.107442 0.085437
+dry 30-cycle sum 21.638800 replacement cap at 0.45 operational, 100% retained: 7.838800 8.438800
+humid 30-cycle sum 18.709200 replacement cap at 0.45 operational, 100% retained: 4.909200 5.509200
